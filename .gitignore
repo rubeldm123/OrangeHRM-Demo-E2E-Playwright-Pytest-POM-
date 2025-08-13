@@ -1,0 +1,11 @@
+playwright-report/
+test-results/
+videos/
+screenshot/
+allure-results/
+allure-report/
+trace.zip
+*.webm
+.venv/
+.pytest_cache/
+__pycache__/

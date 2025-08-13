@@ -1,0 +1,5 @@
+# Same as Feb and apr 2024 set, but with Allure plugin bumped to Apr 2024
+pytest==7.4.4
+playwright==1.42.0
+allure-pytest==2.13.5
+openpyxl==3.1.2

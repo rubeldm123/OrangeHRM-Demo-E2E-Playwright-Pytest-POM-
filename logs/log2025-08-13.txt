@@ -1,0 +1,100 @@
+2025-08-13 11:31:10,850 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:31:10,951 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:31:12,001 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:31:20,776 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:31:20,865 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:31:21,844 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:34:14,133 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:34:14,231 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:34:15,296 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:34:23,946 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:34:24,055 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:34:25,051 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:38:03,969 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:38:04,109 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:38:05,379 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:38:15,066 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:38:15,477 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:38:16,717 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:47:24,990 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:47:25,074 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:47:26,077 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:47:35,036 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:47:35,137 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:47:36,012 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:47:44,332 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:47:44,428 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:47:45,503 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:47:53,024 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:47:53,096 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:48:02,973 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as AdminX
+2025-08-13 11:48:03,104 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:48:03,844 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:09,582 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as NotAUser
+2025-08-13 11:48:09,730 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:48:10,250 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:17,040 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as  admin 
+2025-08-13 11:48:17,143 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:48:17,775 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:25,787 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:48:25,841 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:48:26,604 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:33,835 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:48:33,894 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as ADMIN123
+2025-08-13 11:48:34,788 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:42,880 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:48:42,934 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as  admin123 
+2025-08-13 11:48:44,132 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:51,990 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as nouser
+2025-08-13 11:48:52,037 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as nopass
+2025-08-13 11:48:52,591 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:48:59,826 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:08,191 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as whatever
+2025-08-13 11:49:08,281 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:15,430 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:49:15,529 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:22,721 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as   Admin  
+2025-08-13 11:49:22,800 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as   admin123  
+2025-08-13 11:49:23,308 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:30,903 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as admin
+2025-08-13 11:49:30,956 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:49:31,863 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:39,153 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:49:39,196 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as ADMIN123
+2025-08-13 11:49:40,035 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:46,615 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:49:46,668 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:49:47,533 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:49:54,716 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2025-08-13 11:49:54,783 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+2025-08-13 11:49:55,260 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:03,323 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Édmin
+2025-08-13 11:50:03,388 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as pässwörd
+2025-08-13 11:50:03,953 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:10,952 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as 管理者
+2025-08-13 11:50:11,017 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as 秘密
+2025-08-13 11:50:11,534 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:18,610 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Админ
+2025-08-13 11:50:18,665 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as пароль
+2025-08-13 11:50:19,254 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:26,473 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as ' OR '1'='1
+2025-08-13 11:50:26,557 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as anything
+2025-08-13 11:50:27,235 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:33,449 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:50:33,544 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as ' OR '1'='1
+2025-08-13 11:50:34,371 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:42,814 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as <script>alert(1)</script>
+2025-08-13 11:50:42,887 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 11:50:43,674 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:50:50,213 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:50:50,248 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as <img src=x onerror=alert(1)>
+2025-08-13 11:50:51,198 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 11:51:41,720 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 11:51:41,769 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 11:51:42,977 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 12:04:06,381 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 12:04:06,490 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as admin123
+2025-08-13 12:04:07,273 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
+2025-08-13 12:04:15,768 - INFO - pages.BasePage - Typing in an Element username_CSS and entered value as Admin
+2025-08-13 12:04:15,830 - INFO - pages.BasePage - Typing in an Element password_CSS and entered value as wrongpass
+2025-08-13 12:04:16,800 - INFO - pages.BasePage - Clicking on an Element login_BTN_CSS
